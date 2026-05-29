@@ -1,0 +1,179 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.cover2{
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+
+body {
+    min-height: 100vh;
+    padding-left: 10%;
+
+    background-image: url("https://res.cloudinary.com/dftacepnw/image/upload/v1769020282/ChatGPT_Image_Jan_21_2026_10_59_52_PM_vt8bol.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 40px;
+}
+
+
+.info-grid {
+    width: 360px;
+    padding: 24px;
+
+    background: rgba(255, 255, 255, 0.78);
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.16);
+
+    display: grid;
+    grid-template-columns: 1fr;
+    row-gap: 14px;
+}
+
+
+.info-item {
+    padding: 12px 14px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid #eee;
+}
+
+.info-item h3 {
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+}
+
+
+#map {
+    width: 520px;
+    height: 480px;
+
+    background: #fff;
+    border-radius: 18px;
+    overflow: hidden;
+
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.18);
+}
+
+
+.leaflet-control-zoom {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+}
+
+.leaflet-control-zoom a {
+    color: #d32f2f;
+}
+
+
+@media (max-width: 900px) {
+    body {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .info-grid {
+        width: 90%;
+    }
+
+    #map {
+        width: 90%;
+        height: 360px;
+    }
+}
+
+.cover {
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(4px);
+
+    display: none;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 999;
+}
+
+
+.confirm_delivery {
+    width: 340px;
+    padding: 26px;
+
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 18px;
+
+    box-shadow: 0 22px 50px rgba(0, 0, 0, 0.3);
+
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+
+    text-align: center;
+}
+
+
+.confirm_delivery h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+}
+
+
+.confirm_delivery button {
+    padding: 12px;
+    font-size: 14px;
+    font-weight: 600;
+
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+#me {
+    width: 100%;
+    background: #d32f2f;
+    color: white;
+}
+
+#me:hover {
+    background: #b71c1c;
+}
+
+
+#not_me {
+    background: #eee;
+    color: #333;
+}
+
+#not_me:hover {
+    background: #ddd;
+}
